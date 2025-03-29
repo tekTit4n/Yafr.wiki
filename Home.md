@@ -9,6 +9,7 @@ Welcome to the Yafr wiki!
 * Allow, either enter file name prefix or use parent directory name as prefix
 * Allow to see a preview of changes to file names
 * Rename the files by adding the Prefix to the existing file names
+* Allow moving to a different folder once renamed.
 
 
 ***
